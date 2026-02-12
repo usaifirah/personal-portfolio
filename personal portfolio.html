@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== COLORS ===== */
+:root{
+    --primary:rgb(65, 3, 13);
+    --secondary:rgb(250, 83, 110);
+    --accent:Pink;
+    --light:#F3F4F6;
+    --white:#FFFFFF;
+}
+
+/* ===== GLOBAL ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:var(--light);
+    color:var(--primary);
+    scroll-behavior:smooth;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2rem;
+    position:relative;
+}
+
+h2::after{
+    content:'';
+    width:60px;
+    height:4px;
+    background:var(--accent);
+    display:block;
+    margin:10px auto 0;
+}
+
+/* ===== HEADER ===== */
+header{
+    background:var(--primary);
+    color:var(--white);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:600;
+}
+
+.logo span{
+    color:var(--accent);
+}
+
+nav a{
+    color:var(--white);
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--accent);
+}
+
+/* ===== HERO ===== */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    background:var(--white);
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:2.8rem;
+    margin-bottom:15px;
+}
+
+.hero-text span{
+    color:var(--secondary);
+}
+
+.hero-text p{
+    max-width:500px;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    background:var(--secondary);
+    color:var(--white);
+    padding:12px 28px;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:var(--accent);
+}
+
+.hero-img{
+    flex:1;
+    text-align:center;
+}
+
+.hero-img img{
+    width:250px;
+    border-radius:50%;
+    border:6px solid var(--secondary);
+}
+
+/* ===== GRID CARDS ===== */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:var(--white);
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.05);
+    border-left:4px solid var(--secondary);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* ===== SKILLS ===== */
+.skill{
+    margin-bottom:20px;
+}
+
+.skill-bar{
+    background:rgb(220, 219, 219);
+    height:8px;
+    border-radius:5px;
+    overflow:hidden;
+}
+
+.skill-fill{
+    height: 50px;
+    background:var(--secondary);
+}
+
+/* ===== CONTACT ===== */
+.contact{
+    background:var(--primary);
+    color:var(--white);
+    text-align:center;
+    padding:60px 10%;
+}
+
+.contact span{
+    color:var(--accent);
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:20px;
+    background:var(--primary);
+    color:var(--white);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:2rem;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MY<span>PORTFOLIO</span></div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="about">
+    <div class="hero-text">
+        <h1>Hello, I'm <span>USAIFIRAH AAMIR</span></h1>
+        <p>
+            An innovative web developer focused on building clean, responsive, and user-friendly digital experiences.
+        </p>
+    </div>
+    <div class="hero-img">
+        <img src="images/Profile.webp" height="auto" width="auto" alt="Profile">
+    </div>
+</section>
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2>Experience</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Web Developer</h3>
+            <p>Transforming ideas into powerful, elegant websites through creativity, precision, and modern web technologies.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>MY PROJECTS WITH HTML AND CSS</h3>
+            <p>MCQS, Recipe, Timetble, Login Form, Own Website, Result card, Restruant Page and Midterm Project</p>
+        </div>
+        <div class="card">
+            <h3>WITH JS</h3>
+            <p>Babique websites, Calculator, ATM Machine</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        <p>HTML</p>
+        <div class="skill-bar">
+            <div class="skill-fill" style="width:50%"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <p>CSS</p>
+        <div class="skill-bar">
+            <div class="skill-fill" style="width:100%"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="skill-bar">
+            <div class="skill-fill" style="width:80%"></div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: binteaamir469136@email.com</p>
+    <p>Phone: 0312-345678</p>
+    <p>Location: Karachi</p>
+</section>
+
+<footer>
+    © 2026 usaifirah aamir | Personal Portfolio
+</footer>
+</body>
+</html>
